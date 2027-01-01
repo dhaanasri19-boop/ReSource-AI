@@ -1,6 +1,8 @@
 # ReSource AI ♻️
 ## 🚀 Live Demo
+## Application Screenshot
 
+![ReSource AI Homepage](ReSource_AI_Homepage.png)
 Try the application here:
 
 https://resource-ai-hdhdieuhdkzpngvvai8ykr.streamlit.app/
