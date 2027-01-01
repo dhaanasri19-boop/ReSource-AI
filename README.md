@@ -1,4 +1,9 @@
 # ReSource AI ♻️
+## 🚀 Live Demo
+
+Try the application here:
+
+https://resource-ai-hdhdieuhdkzpngvvai8ykr.streamlit.app/
 
 ## About the Project
 ReSource AI is a smart circular resource platform that encourages the reuse of unused materials and reduces waste.
