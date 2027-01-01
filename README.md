@@ -17,7 +17,7 @@ ReSource AI is a smart circular resource platform that encourages the reuse of u
    pip install -r requirements.txt
 
 2. Run the application:
-   streamlit run app.py
+   streamlit run app,py.py
 
 ## Project Goal
 To connect unused resources with people who can reuse them and promote sustainable living.
